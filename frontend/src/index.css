@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #D32F2F; /* Deep Red */
+  --color-secondary: #FFC107; /* Gold/Amber */
+  --color-dark-bg: #121212;
+  --color-dark-surface: #1E1E1E;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-gray-100 overflow-x-hidden antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #121212; 
+}
+::-webkit-scrollbar-thumb {
+  background: #D32F2F; 
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b71c1c; 
+}
